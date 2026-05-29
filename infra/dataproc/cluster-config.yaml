@@ -1,0 +1,14 @@
+clusterName: telecom-cluster
+config:
+  gceClusterConfig:
+    zoneUri: asia-south1-c
+
+  masterConfig:
+    numInstances: 1
+    machineTypeUri: e2-standard-2
+
+  softwareConfig:
+    imageVersion: 2.2-debian12
+
+  initializationActions:
+    - executableFile: gs://telecom-platform-data-joel/init/install_kafka_jars.sh

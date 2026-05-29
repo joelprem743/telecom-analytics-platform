@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+telecom_env/
+
+# Runtime data
+data/
+checkpoints/
+
+# Secrets
+keys/
+*.json
+
+# Spark artifacts
+metastore_db/
+spark-warehouse/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+airflow/logs/
+airflow_env/

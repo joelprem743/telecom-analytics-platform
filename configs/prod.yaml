@@ -1,0 +1,24 @@
+gcp:
+  project_id: active-area-495811-b9
+  region: asia-south1
+  zone: asia-south1-c
+
+storage:
+  bucket: telecom-platform-data-joel
+
+kafka:
+  bootstrap_servers: 10.160.0.3:9092
+  topic: telecom_cdr_raw
+  starting_offsets: latest
+
+spark:
+  shuffle_partitions: 4
+
+streaming:
+  silver_watermark: 10 minutes
+  gold_watermark: 2 minutes
+
+fraud_rules:
+  spam_call_threshold: 10
+  short_call_threshold: 5
+  tower_hop_threshold: 3
